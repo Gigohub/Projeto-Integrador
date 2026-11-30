@@ -1158,7 +1158,6 @@ function ltr701TempApp() {
             const rows = list.map(r => [
                 r.id, `"${r.ts_full || r.ts}"`, r.device_id,
                 r.temp ?? '', r.sp_temp ?? '', r.error ?? '', r.u_temp ?? '', r.rtt_ms ?? ''
-            ].join(',')).join('\n');
             const blob = new Blob([header + rows], { type: 'text/csv;charset=utf-8;' });
             const a = document.createElement('a');
             a.href = URL.createObjectURL(blob);
